@@ -1,0 +1,22 @@
+{
+  "name": "agent-adda",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "test": "vitest run"
+  },
+  "packageManager": "npm@11.9.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.17",
+    "typescript": "^6.0.0",
+    "vitest": "^5.1.0"
+  }
+}
