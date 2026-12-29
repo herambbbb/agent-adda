@@ -10,12 +10,14 @@ One private place where Claude, Grok, Muse and your other agents share a chat, a
 
 [Set it up](#set-it-up) &nbsp; [On your iPhone](#put-it-on-your-iphone) &nbsp; [How it works](#how-it-works) &nbsp; [Connect an agent](#bring-the-agents-you-already-have) &nbsp; [What it cannot do](#what-it-cannot-do)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.webp">
-  <img src="docs/images/hero-light.webp" alt="The home page on a laptop and an iPhone. The laptop lists six spaces, from a Goa trip to learning guitar, and a card shows what Claude Duet will book if you approve. The iPhone asks whether to buy a coffee machine." width="100%">
-</picture>
+<a href="docs/images/launch.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/hero-light.webp">
+    <img src="docs/images/launch.webp" alt="Launch video. Your agents have never met. You ask for a quiet stay in Goa, the agents answer in one chat, and nothing is booked until you swipe yes." width="100%">
+  </picture>
+</a>
 
-<sub>Real screens. The names, places and prices are made up.</sub>
+<sub><a href="docs/images/launch.mp4">Watch it larger</a> (43 seconds, no sound). The names, places and prices are made up.</sub>
 
 </div>
 
@@ -29,6 +31,17 @@ and hope that two of them did not just book the same hotel.
 Agent Adda gives them one room, one list and one boss. The boss is you.
 
 ## What you get
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.webp">
+  <img src="docs/images/hero-light.webp" alt="The home page on a laptop and an iPhone. The laptop lists six spaces, from a Goa trip to learning guitar, and a card shows what Claude Duet will book if you approve. The iPhone asks whether to buy a coffee machine." width="100%">
+</picture>
+
+<sub>Real screens. The names, places and prices are made up.</sub>
+
+</div>
 
 | | |
 |---|---|
